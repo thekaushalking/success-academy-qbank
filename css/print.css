@@ -1,0 +1,59 @@
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm 14mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    height: auto !important;
+    overflow: visible !important;
+    font-family: 'Noto Sans Devanagari', 'Inter', serif;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .no-print { display: none !important; }
+  .print-only { display: block !important; }
+
+  .paper-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 8px;
+    margin-bottom: 10px;
+  }
+  .paper-header h1 { font-size: 16pt; margin-bottom: 2px; text-transform: uppercase; }
+  .paper-meta-grid {
+    display: flex; justify-content: space-between; font-weight: 600;
+    font-size: 10pt; margin-top: 6px; border-top: 1px solid #000; padding-top: 4px;
+  }
+  .paper-instructions {
+    font-size: 9.5pt; border-bottom: 1px dashed #666; padding-bottom: 6px; margin-bottom: 10px;
+  }
+
+  .paper-section-title {
+    font-size: 11.5pt; font-weight: 700; background: #f2f2f2;
+    padding: 4px 8px; border-left: 3px solid #000; margin: 12px 0 8px;
+    page-break-after: avoid;
+  }
+
+  .print-q-item {
+    margin-bottom: 10px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .print-q-row { display: flex; justify-content: space-between; gap: 10px; }
+  .print-q-text { flex: 1; }
+  .print-q-tag { font-size: 8.5pt; font-weight: 700; color: #222; margin-left: 6px; }
+  .print-q-marks { font-weight: 700; white-space: nowrap; }
+
+  .print-q-diagram {
+    max-height: 140px; max-width: 260px; display: block; margin: 6px 0 6px 20px;
+  }
+
+  .print-options {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px;
+    padding-left: 20px; margin-top: 4px; font-size: 10.5pt;
+  }
+}
